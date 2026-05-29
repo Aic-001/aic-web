@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --brand-blue:      #0a6f9c;
+  --brand-blue-deep: #074a69;
+  --brand-blue-ink:  #053951;
+  --brand-green:     #1d8a5c;
+  --brand-coral:     #e87147;
+  --paper:           #fbfaf6;
+  --paper-deep:      #f4f2ec;
+  --surface:         #ffffff;
+  --ink:             #0d1b2a;
+  --ink-soft:        #1f2d3d;
+  --muted:           #5b6470;
+  --muted-soft:      #8a8f99;
+  --rule:            #e5e2da;
+  --rule-soft:       #efece4;
+}
+
+@theme inline {
+  --color-brand-blue:      var(--brand-blue);
+  --color-brand-blue-deep: var(--brand-blue-deep);
+  --color-brand-blue-ink:  var(--brand-blue-ink);
+  --color-brand-green:     var(--brand-green);
+  --color-brand-coral:     var(--brand-coral);
+  --color-paper:           var(--paper);
+  --color-paper-deep:      var(--paper-deep);
+  --color-surface:         var(--surface);
+  --color-ink:             var(--ink);
+  --color-ink-soft:        var(--ink-soft);
+  --color-muted:           var(--muted);
+  --color-muted-soft:      var(--muted-soft);
+  --color-rule:            var(--rule);
+  --color-rule-soft:       var(--rule-soft);
+
+  --font-serif:   var(--font-fraunces), Georgia, serif;
+  --font-sans:    var(--font-manrope), system-ui, sans-serif;
+  --font-display: var(--font-instrument), "Helvetica Neue", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--brand-coral);
+  color: #fff;
+}
