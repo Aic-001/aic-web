@@ -21,7 +21,7 @@ const values = [
 
 export default function ChiSiamo() {
   return (
-    <section id="chi-siamo" className="py-32 bg-surface">
+    <section id="chi-siamo" className="pt-20 pb-32 bg-surface">
       <div className="mx-auto max-w-[1240px] px-7">
         {/* Header */}
         <div className="max-w-2xl mb-16">

@@ -7,14 +7,14 @@
   --brand-green:     #1d8a5c;
   --brand-coral:     #e87147;
   --paper:           #fbfaf6;
-  --paper-deep:      #f4f2ec;
+  --paper-deep:      #edeae2;
   --surface:         #ffffff;
   --ink:             #0d1b2a;
   --ink-soft:        #1f2d3d;
-  --muted:           #5b6470;
-  --muted-soft:      #8a8f99;
-  --rule:            #e5e2da;
-  --rule-soft:       #efece4;
+  --muted:           #48505b;
+  --muted-soft:      #6b717b;
+  --rule:            #cdc8bc;
+  --rule-soft:       #dcd7cb;
 }
 
 @theme inline {
@@ -33,9 +33,9 @@
   --color-rule:            var(--rule);
   --color-rule-soft:       var(--rule-soft);
 
-  --font-serif:   var(--font-fraunces), Georgia, serif;
-  --font-sans:    var(--font-manrope), system-ui, sans-serif;
-  --font-display: var(--font-instrument), "Helvetica Neue", sans-serif;
+  --font-serif:   var(--font-inter), system-ui, sans-serif;
+  --font-sans:    var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-inter), system-ui, sans-serif;
 }
 
 html {

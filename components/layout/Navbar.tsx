@@ -33,7 +33,7 @@ export default function Navbar() {
       <div className="mx-auto max-w-[1240px] px-7 h-[76px] flex items-center justify-between">
         {/* Logo */}
         <a href="#home" className="flex items-center gap-3 shrink-0">
-          <Image src="/logo-aic.png" alt="AIC Logo" width={40} height={40} className="w-10 h-10 object-contain" />
+          <Image src="/logo-aic.png" alt="AIC Logo" width={60} height={60} className="w-[60px] h-[60px] object-contain" />
           <span className="font-serif font-semibold text-ink text-sm leading-tight hidden sm:block">
             Associazione<br />Ingegneri del Calatino
           </span>

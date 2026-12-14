@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import HeroLogo from "./HeroLogo";
 
 export default function Hero() {
   return (
@@ -10,19 +10,12 @@ export default function Hero() {
       {/* Decorative background gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-paper via-paper to-paper-deep pointer-events-none" />
 
-      <div className="relative z-10 mx-auto max-w-[1240px] px-7 text-center py-32 pt-40">
-        {/* Logo */}
-        <div className="flex justify-center mb-10">
-          <Image
-            src="/logo-aic.png"
-            alt="Logo AIC"
-            width={140}
-            height={140}
-            className="w-[140px] h-[140px] object-contain"
-            priority
-          />
-        </div>
+      <div className="relative z-10 mx-auto max-w-[1240px] px-7 text-center pt-24 pb-12">
+        {/* Logo (parallax + dissolvenza allo scroll) */}
+        <HeroLogo />
 
+        {/* Testo: scorre sopra il logo */}
+        <div className="relative z-10">
         {/* Eyebrow */}
         <p className="font-display text-xs uppercase tracking-[0.25em] text-muted mb-4">
           Caltagirone · Sicilia
@@ -61,6 +54,7 @@ export default function Hero() {
           >
             Scopri di più
           </a>
+        </div>
         </div>
       </div>
 

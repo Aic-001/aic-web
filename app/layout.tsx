@@ -1,26 +1,12 @@
 import type { Metadata } from "next";
-import { Fraunces, Manrope, Instrument_Sans } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
-const fraunces = Fraunces({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-fraunces",
-  weight: ["300", "400", "500", "600", "700"],
-  style: ["normal", "italic"],
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  variable: "--font-manrope",
-  weight: ["300", "400", "500", "600", "700"],
-});
-
-const instrument = Instrument_Sans({
-  subsets: ["latin"],
-  variable: "--font-instrument",
-  weight: ["400", "500", "600"],
+  variable: "--font-inter",
   style: ["normal", "italic"],
 });
 
@@ -37,7 +23,7 @@ export default function RootLayout({
   return (
     <html
       lang="it"
-      className={`${fraunces.variable} ${manrope.variable} ${instrument.variable}`}
+      className={inter.variable}
     >
       <body className="min-h-full flex flex-col">
         <Navbar />
